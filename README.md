@@ -5,7 +5,25 @@
 
 > A recommender system that suggests the next practice activities (ASSISTments) to each student. Three models are built and compared on a chronological split: a **Popularity baseline**, **Content-Based filtering** and **TruncatedSVD** matrix factorization. TruncatedSVD (128 components) is the best model with NDCG@10 = 0.412 and hit rate@10 = 72.8%.
 
-**Contents:** 1 Summary | 2 Problem | 3 Dataset | 4 Cleaning | 5 Exploratory analysis | 6 Method | 7 Tuning | 8 Results | 9 Segments | 10 Examples | 11 Responsible recommendation | 12 Limitations | 13 Conclusion | 14 Repository and how to run | 15 AI disclosure | 16 References | 17 Demo and dashboard
+## Contents
+
+- [1 Summary](#1-summary)
+- [2 Problem](#2-problem)
+- [3 Dataset](#3-dataset)
+- [4 Data cleaning and filtering](#4-data-cleaning-and-filtering)
+- [5 Exploratory data analysis](#5-exploratory-data-analysis)
+- [6 Method](#6-method)
+- [7 Tuning TruncatedSVD](#7-tuning-truncatedsvd)
+- [8 Results (test set)](#8-results-test-set)
+- [9 Segment analysis](#9-segment-analysis)
+- [10 Example recommendations](#10-example-recommendations)
+- [11 Responsible recommendation](#11-responsible-recommendation)
+- [12 Limitations](#12-limitations)
+- [13 Conclusion](#13-conclusion)
+- [14 Repository and how to run](#14-repository-and-how-to-run)
+- [15 AI disclosure](#15-ai-disclosure)
+- [16 References](#16-references)
+- [17 Demo and dashboard](#17-demo-and-dashboard)
 
 ---
 
@@ -34,7 +52,7 @@ The dataset contains exercises only (no notes or videos), so the system recommen
 
 ## 3. Dataset
 
-ASSISTments Combined Dataset 2009-10 from the ASSISTments research team (Worcester Polytechnic Institute): <https://sites.google.com/site/assistmentsdata/home/assistment-2009-2010-data/combined-dataset-2009-10>. The raw file (121 MB) is not stored in this repository; download it and place it at `data/raw/assistments_2009_2010.csv`.
+ASSISTments Combined Dataset 2009-10 from the ASSISTments research team (Worcester Polytechnic Institute): <https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data?authuser=0>. The raw file (121 MB) is not stored in this repository; download it and place it at `data/raw/assistments_2009_2010.csv`.
 
 | Property | Value |
 |---|---|
@@ -246,10 +264,14 @@ report/PROJECT_REPORT.pdf                            written report
 
 Reproducibility: seed 4060; Python 3.13, numpy 2.4, pandas 2.2, scikit-learn 1.6 (see `results/run_info.json`).
 
+## 15. AI disclosure
+
+Helped by **GitHub Copilot** for code suggestions, debugging, and README drafting.
+
 ## 16. References
 
 * Feng, M., Heffernan, N. and Koedinger, K. (2009). Addressing the assessment challenge with an online system that tutors as it assesses. *User Modeling and User-Adapted Interaction*, 19(3), 243-266.
-* ASSISTments Combined Dataset 2009-10: <https://sites.google.com/site/assistmentsdata/home/assistment-2009-2010-data/combined-dataset-2009-10>
+* ASSISTments Combined Dataset 2009-10: <https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data?authuser=0>.
 
 ## 17. Demo and dashboard
 
