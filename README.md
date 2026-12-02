@@ -281,7 +281,7 @@ Helped by **GitHub Copilot** for code suggestions, debugging, and README draftin
 * Pick a class and see total, struggling and excelling students, class progress, a proficiency donut, top students and a performance gauge.
 * Open any student (button or ID search) to see their recent practice and the Top-10 assistments from each of the three models, with badges showing where the models agree.
 * Open *Model Evaluation* for the test-set tables, confidence intervals and the history and school-size breakdowns.
-* Read the *About & Ethics* page for how to interpret the bands and the responsible-use notes.
+* Read the *About & Ethics* page for how to interpret the bands and the responsible-use notes
 
 Recommendations in the demo come from models refitted on all interactions; the accuracy figures come from the chronological test split. Proficiency bands are illustrative, and only pseudonymous student IDs are shown.
 
