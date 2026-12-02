@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_changed_or_removed,note
+Drop rows with missing student / assistment / order id,1011079,1011079,0,
+Drop exact duplicate rows,1011079,1011079,0,
+Drop survey rows (not exercises),1011079,1010690,389,
+"correct outside [0, 1] set to missing",1010690,1010690,0,0 values affected
+"Clip attempt_count to [1, 10]",1010690,1010690,0,27136 values changed
+Invalid response times set to missing,1010690,1010690,0,570 values affected

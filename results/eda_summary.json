@@ -1,0 +1,12 @@
+{
+  "Students": 3543,
+  "Assistments (items)": 3251,
+  "Interactions (student-assistment pairs)": 385923,
+  "Average assistments per student": 108.9,
+  "Average students per assistment": 118.7,
+  "Average first-attempt success rate": 0.713,
+  "Average strength": 0.937,
+  "Density": "3.35%",
+  "Sparsity": "96.65%",
+  "Schools / teachers / classes": "42 / 95 / 151"
+}

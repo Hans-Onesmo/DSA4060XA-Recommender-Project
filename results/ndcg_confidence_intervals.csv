@@ -1,0 +1,4 @@
+,NDCG@10,CI low (95%),CI high (95%)
+Popularity,0.0399,0.0362,0.0439
+ContentBased,0.2308,0.2206,0.2413
+TruncatedSVD,0.4117,0.3997,0.4237

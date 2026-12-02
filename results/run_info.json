@@ -1,0 +1,25 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "runtime_minutes": 2.9,
+  "config": {
+    "MIN_ITEM_USERS": 50,
+    "MIN_USER_ITEMS": 20,
+    "MAX_ITEMS": 4000,
+    "ATTEMPT_CLIP": 10,
+    "VAL_FRAC": 0.1,
+    "TEST_FRAC": 0.2,
+    "TOP_SKILLS": 150,
+    "SVD_COMPONENTS": [
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "seed": 4060
+}

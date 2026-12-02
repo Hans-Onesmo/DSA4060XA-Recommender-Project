@@ -1,0 +1,13 @@
+{
+  "total_log_rows": 1011079,
+  "columns": 20,
+  "unique_students": 8519,
+  "unique_problems": 35978,
+  "unique_assistments": 22039,
+  "exact_duplicate_rows": 0,
+  "missing_response_time": 125,
+  "rows_without_skill": 577989,
+  "rows_without_problem_set_info": 11006,
+  "order_id_is_unique": true,
+  "order_id_increasing_within_every_student": true
+}

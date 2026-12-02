@@ -1,0 +1,13 @@
+group,model,students,ndcg
+small schools,Popularity,1126,0.05116500510530415
+small schools,ContentBased,1126,0.2380111666499314
+small schools,TruncatedSVD,1126,0.4097375489199272
+medium schools,Popularity,1126,0.06187831449573315
+medium schools,ContentBased,1126,0.16435822863296679
+medium schools,TruncatedSVD,1126,0.32648385977512223
+large schools,Popularity,1126,0.00601525664061102
+large schools,ContentBased,1126,0.2551082477773199
+large schools,TruncatedSVD,1126,0.4770678237006122
+unknown school,Popularity,165,0.043372994267581545
+unknown school,ContentBased,165,0.4687566587637449
+unknown school,TruncatedSVD,165,0.5611035312192669
