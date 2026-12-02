@@ -285,9 +285,4 @@ Helped by **GitHub Copilot** for code suggestions, debugging, and README draftin
 
 Recommendations in the demo come from models refitted on all interactions; the accuracy figures come from the chronological test split. Proficiency bands are illustrative, and only pseudonymous student IDs are shown.
 
-**Hosted demo link:** [PASTE THE LINK HERE](PASTE_LINK_HERE)
-
-*(Host `dashboard/recommender_dashboard.html` for free with GitHub Pages: in the repository go to Settings, Pages, choose the main branch and the folder holding the file, then paste the resulting URL above. If you host the Streamlit app instead, paste its Streamlit Community Cloud URL.)*
-
-![App screenshot](images/app_screenshot.png)
-*(Add your own screenshot as `images/app_screenshot.png`.)*
+**Hosted demo link:** <https://hans-onesmo.github.io/DSA4060XA-Recommender-Project/dashboard/recommender_dashboard.html>
